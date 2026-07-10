@@ -1,0 +1,380 @@
+/* // Extra small devices (portrait phones, less than 576px) */
+@media (max-width: 575.98px) {
+
+    .carousel-caption h1 {
+        font-size: 28px;
+        letter-spacing: 2px;
+    }
+
+    .carousel-caption p {
+        display: none;
+    }
+
+    .carousel-caption button {
+        padding: 4px 10px;
+        font-size: 12px;
+    }
+
+    .carousel-caption {
+        bottom: -0.75rem !important;
+    }
+
+    .carousel-indicators {
+        display: none;
+    }
+
+    .who {
+        padding: 40px 15px 0;
+    }
+
+    .section h1 {
+        font-size: 25px;
+        margin-bottom: 8px;
+    }
+
+    .service-card {
+        padding: 20px 25px;
+    }
+
+    .service-card i {
+        font-size: 50px;
+        padding-bottom: 20px;
+    }
+
+    .service-card p {
+        font-size: 12px;
+        margin-bottom: 12px;
+    }
+
+    .line h1 {
+        padding-bottom: 19px;
+        padding-top: 40px;
+    }
+
+    .join-section {
+        padding: 28px 0;
+        margin-top: 75px;
+    }
+
+    .join-section h2 {
+        margin-bottom: 7px;
+        margin-top: -23px;
+        font-weight: 500;
+    }
+
+    .join-section p {
+        margin: 0px auto 8px;
+        font-size: 12px;
+    }
+
+    .btn {
+        padding: 5px 10px;
+    }
+
+    .detail p {
+        margin-bottom: 1rem;
+        font-size: 12px;
+    }
+
+    .detail h5 {
+        font-size: 20px;
+    }
+
+    .icon-box div {
+        font-size: 40px;
+        padding: 0px 7px;
+    }
+
+    .user-info {
+        display: block;
+    }
+
+    .nav.prev {
+        display: none;
+    }
+
+    .nav.next {
+        display: none;
+    }
+
+    .user-details .name {
+        padding-left: 43px;
+    }
+
+    .user-details .company {
+        padding-left: 14px;
+    }
+
+    .team {
+        padding-top: 45px;
+    }
+
+    .team p {
+        padding-top: 10px;
+    }
+
+    .album img {
+        width: 100%;
+        height: 100%;
+        padding-top: 20px;
+        /* margin-left: 55px; */
+    }
+
+    /* .album:hover .album-info {
+        height: 30%;
+        width: 100%;
+    } */
+
+
+
+    .album-info h5 {
+        font-size: 17px;
+        margin-bottom: 29px;
+    }
+
+    .team p {
+        padding-top: 12px;
+    }
+
+    .album-info p {
+        font-size: 14px;
+        margin-top: -50px;
+    }
+
+    .team i {
+        font-size: 14px;
+    }
+
+    .order-card {
+        padding: 40px 32px;
+        width: 100%;
+    }
+
+    .order-card i {
+        font-size: 45px;
+    }
+
+    .order-card h1 {
+        margin-bottom: 5px;
+        margin-top: -22px;
+    }
+
+    .tracker {
+        padding: 60px 0;
+    }
+
+    .col-12 {
+        margin: 10px 0;
+    }
+
+    .team p {
+        padding-top: 27px;
+        font-size: 14px;
+        padding-bottom: 6px;
+    }
+
+    .bio {
+        margin-left: 50px;
+        margin-top: 3px;
+    }
+
+    .bio p {
+        margin-bottom: 30px;
+    }
+
+    .row>* {
+        margin-bottom: 2px;
+    }
+
+
+    .filter-button {
+        margin-top: -23px;
+        font-size: 9px;
+    }
+
+    .gallery-title {
+        margin-bottom: 45px;
+    }
+
+    .bn1 h2 {
+        margin-top: 10px;
+        font-size: 20px;
+    }
+
+    .bn1 p {
+        font-size: 15px;
+    }
+
+    .bn1 i {
+        font-size: 20px;
+    }
+
+    .bn2 h4 {
+        margin-top: 15px;
+    }
+
+    .bn2 p {
+        margin-bottom: 0px;
+    }
+
+    .bn3 h4 {
+        margin-top: 20px;
+    }
+
+    .btn1 {
+        font-size: 12px;
+    }
+
+    .bn4 h4 {
+        margin-top: 15px;
+    }
+    .cn1 {
+    text-align: center;
+    }
+    .flow{
+            font-size: 14px;
+    }
+
+}
+
+/* // Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) and (max-width: 767.98px) {}
+
+/* // Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+
+    .carousel-caption {
+        bottom: 2.25rem !important;
+    }
+
+    .carousel-caption h1 {
+        font-size: 37px;
+    }
+
+    .carousel-caption p {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    .carousel-caption button {
+        padding: 3px 17px;
+        margin-top: 20px;
+    }
+
+    .who {
+        padding: 32px 45px 0;
+    }
+
+    .section h1 {
+        font-size: 35px;
+    }
+
+    .line h1 {
+        padding-bottom: 22px;
+        padding-top: 25px;
+        font-size: 35px;
+    }
+
+    .service-card i {
+        font-size: 65px;
+        padding-bottom: 25px;
+    }
+
+    .service-card {
+        padding: 20px 25px;
+    }
+
+    .join-section {
+        margin-top: 45px;
+        padding: 35px 0;
+    }
+
+    .join-section h2 {
+        margin-bottom: 12px;
+        margin-top: -20px;
+    }
+
+    .offer h2 {
+        padding-bottom: 21px;
+        padding-top: 35px;
+        font-size: 35px;
+    }
+
+    .bx1 {
+        margin-bottom: 25px;
+    }
+
+    .customer h2 {
+        padding-bottom: 12px;
+        padding-top: 10px;
+    }
+
+    .bio {
+        margin-left: 40px;
+        margin-top: 5px;
+    }
+
+    .bio h5 {
+        font-size: 15px;
+    }
+
+    .bio p {
+        margin-left: -15px;
+        font-size: 10px;
+    }
+
+    .col-md-12 {
+        margin-top: 45px;
+        margin-bottom: -45px;
+    }
+
+    .order-card i {
+        font-size: 55px;
+        margin-bottom: 7px;
+    }
+
+    .b1 {
+        margin-bottom: 20px;
+    }
+
+    .tracker {
+        padding: 35px 0;
+    }
+
+    .nav.prev {
+        display: none;
+    }
+
+    .nav.next {
+        display: none;
+    }
+
+}
+
+/* // Large devices (desktops, 992px and up) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+
+    .carousel-caption {
+        bottom: 6.25rem !important;
+    }
+
+    .carousel-caption h1 {
+        font-size: 60px;
+    }
+
+    .carousel-caption p {
+        font-size: 13px;
+    }
+
+    .carousel-caption button {
+        padding: 8px 29px;
+    }
+
+
+
+
+
+}
+
+/* // Extra large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {}

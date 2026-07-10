@@ -1,0 +1,649 @@
+* {
+    box-sizing: border-box;
+}
+
+.navbar-brand {
+    font-weight: bold !important;
+    font-size: 30px !important;
+}
+
+.nav-link {
+    color: black;
+    text-transform: uppercase;
+    font-weight: bold !important;
+    font-size: 18px;
+}
+
+.nav-link i {
+    font-size: 30px !important;
+}
+
+.nav-link:hover {
+    color: rgb(255, 0, 0) !important;
+}
+
+.nav-link:focus {
+    color: rgb(255, 0, 0) !important;
+}
+
+.navbar-brand {
+    color: red !important;
+}
+
+.carousel-caption h1 {
+    font-size: 100px;
+    letter-spacing: 5px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.carousel-caption p {
+    font-size: 18px;
+    letter-spacing: 4px;
+    padding-bottom: 45px;
+}
+
+.carousel-caption button {
+    background-color: red;
+    color: white;
+    padding: 20px 30px;
+    border: none;
+    margin-bottom: 22px;
+}
+
+.carousel-caption {
+    bottom: 8.25rem !important;
+}
+
+.who {
+    padding: 80px 0;
+}
+
+.section {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section h1 {
+    font-size: 40px;
+    font-weight: bold;
+    color: #3f444a;
+    margin-bottom: 15px;
+}
+
+.section p {
+    max-width: 700px;
+    margin: auto;
+    color: #5c6873;
+}
+
+.accordian-header {
+    margin-left: 13px;
+}
+
+
+.accordion-button {
+    background: grey !important;
+    color: white !important;
+    font-weight: bold !important;
+    margin-bottom: 13px !important;
+    box-shadow: none !important;
+    border: none;
+}
+
+.accordion-button:hover {
+    background: rgb(205, 20, 20) !important;
+
+}
+
+.accordion-button:focus {
+    background: rgb(205, 20, 20) !important;
+
+}
+
+.progress {
+    margin-bottom: 25px;
+    height: 40px;
+    border-radius: 0;
+}
+
+.progress p {
+    text-align: left;
+    margin-bottom: 4px;
+    padding-left: 15px;
+}
+
+.progress-bar {
+    background-color: red !important;
+    animation: fillbar 2s ease-in-out;
+}
+
+@keyframes fillbar {
+    from {
+        width: 0;
+    }
+}
+
+.line h1 {
+    text-align: center;
+    padding-bottom: 25px;
+    padding-top: 65px;
+}
+
+.service-card {
+    padding: 40px 25px;
+    border: 1px solid gray;
+    transition: 0.4s;
+    height: 100%;
+    border-radius: 5%;
+}
+
+.service-card i {
+    font-size: 90px;
+    padding-bottom: 65px;
+    color: #3f444a;
+}
+
+.service-card h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #3f444a;
+}
+
+.service-card p {
+    font-size: 15px;
+    color: #777 !important;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background-color: red;
+    color: white;
+    border-radius: 0;
+    padding: 8px 25px;
+}
+
+.service-card:hover {
+    /* transform: translateY(-10px); */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    background-color: #3f444a;
+    color: white;
+}
+
+.service-card:hover i,
+.service-card:hover h4,
+.service-card:hover p {
+    color: white;
+}
+
+.join-section {
+    background-image: url("../images/background.png");
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+    color: white;
+    margin-top: 80px;
+}
+
+.join-section i {
+    font-size: 50px;
+    color: #ec4848;
+    margin-bottom: 36px;
+}
+
+.join-section h2 {
+    margin-bottom: 35px;
+    font-weight: 700;
+}
+
+.join-section p {
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+.offer h2 {
+    text-align: center;
+    padding-bottom: 25px;
+    padding-top: 65px
+}
+
+.detail h5 {
+    color: #3f444a;
+}
+
+.details p {
+    margin-left: 12px;
+    color: #5c6873;
+}
+
+.bx1 {
+    margin-bottom: 70px;
+}
+
+.icon-box {
+    margin-right: 20px;
+}
+
+.icon-box div {
+    font-size: 53px;
+    background-color: #ec4848;
+    padding: 6px 16px;
+    text-align: center;
+    color: white;
+}
+
+
+
+/* testimonial slider css */
+
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&display=swap");
+
+:root {
+    --space-cadet: #1f2041;
+    --sunglow: #ffc857;
+    --dark-cyan: #119da4;
+    --paynes-gray: #19647e;
+    --light-color: #fff;
+    --muted-color: slategray;
+    --dot-color: #ccc;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+}
+
+.testimonial-slider {
+    max-width: 1200px;
+    width: 90%;
+    background-color: var(--light-color);
+    padding: 30px;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+    margin: auto;
+}
+
+.testimonial-list {
+    display: flex;
+    overflow: hidden;
+}
+
+.testimonial {
+    flex: 1 0 100%;
+    text-align: center;
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.testimonial .bi-quote {
+    font-size: 4rem;
+    color: var(--sunglow);
+    opacity: 0.75;
+}
+
+
+.user-info {
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.user-info img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+}
+
+.user-details {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.user-details .name {
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: var(--dark-cyan);
+}
+
+p {
+    margin-bottom: 0px;
+}
+
+.user-details .company {
+    color: var(--muted-color);
+}
+
+
+/* button navigation */
+
+.nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 42px;
+    height: 42px;
+    font-size: 1.5rem;
+    border-radius: 50%;
+    background-color: var(--light-color);
+    color: black;
+    transition: 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.testimonial-slider:hover .nav {
+    opacity: 1;
+}
+
+.nav:hover {
+    background-color: var(--dark-cyan);
+    color: var(--light-color);
+    text-align: center;
+}
+
+.nav.prev {
+    left: 5px;
+    color: black !important;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.nav.next {
+    right: 10px;
+    color: black !important;
+    margin-top: 30px;
+}
+
+/* dot navigation */
+
+.dots-container {
+    text-align: center;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    display: inline-block;
+    border-radius: 5px;
+    margin-inline: 5px;
+    background-color: var(--dot-color);
+    transition: width 0.5s;
+}
+
+.dot.active {
+    width: 30px;
+    background-color: var(--paynes-gray);
+}
+/* ------------------------------------------------ */
+.tracker {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.752), rgba(0, 0, 0, 0.7)), url("../images/bgimage2.png");
+    background-size: cover;
+    background-position: center;
+    padding: 80px 0;
+    color: white;
+    margin-top: 80px;
+}
+
+.order-card {
+    padding: 40px 25px;
+    border: 1px solid gray;
+    transition: 0.4s;
+    height: 100%;
+    background-color: #61231979;
+    justify-content: center;
+    text-align: center;
+}
+
+.order-card i {
+    font-size: 70px;
+    margin-bottom: 27px;
+}
+
+.order-card h1 {
+    margin-bottom: 15px;
+}
+
+.order-card p {
+    letter-spacing: 4px;
+}
+
+.order-card:hover {
+    box-shadow: 0 10px 20px rgba(28, 148, 169, 0.667) !important;
+}
+
+.team {
+    text-align: center;
+    padding-top: 65px;
+}
+
+.team p {
+    padding-top: 20px;
+}
+
+.album {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+}
+
+.album img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    padding-top: 50px;
+}
+
+.album-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 0;
+    overflow: hidden;
+    width: 100%;
+    background: #e4474783;
+    color: white;
+    text-align: center;
+    /* padding: 15px; */
+    transition: all .5s ease;
+}
+
+.album-info h5 {
+    text-transform: uppercase;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.album-info p {
+    font-size: 20px;
+    margin-top: -50px;
+}
+
+.album:hover .album-info {
+    height: 30%;
+}
+
+.advice {
+    background-color: #151515;
+    color: white;
+}
+
+.bn1 h2 {
+    margin-top: 40px;
+    color: #ec4848;
+}
+
+.bn1 i {
+    border-radius: 0%;
+    background-color: white;
+    color: black;
+    font-size: 30px;
+    margin-top: 15px;
+}
+
+.btn1 {
+    background-color: red;
+    color: white;
+    margin-top: 6px;
+    padding-top: 4px;
+}
+
+.bn2 h4 {
+    margin-top: 40px;
+}
+
+.bn2 p {
+    margin-bottom: 19px;
+}
+
+.bn2 p i {
+    color: #e24646;
+}
+
+.bn3 h4 {
+    margin-top: 40px;
+}
+
+.bn4 h4 {
+    margin-top: 40px;
+}
+
+.bn4 img {
+    margin-top: 9px;
+}
+
+.flow span {
+    color: #6a2626;
+}
+
+.cn1 {
+    text-align: right;
+    padding: 7px 0;
+}
+
+/* portfolio css */
+
+
+
+.gallery-title {
+    font-size: 36px;
+    color: #42B32F;
+    text-align: center;
+    font-weight: 500;
+    margin-bottom: 70px;
+}
+
+.gallery-title:after {
+    content: "";
+    position: absolute;
+    width: 7.5%;
+    left: 46.5%;
+    height: 45px;
+    border-bottom: 1px solid #5e5e5e;
+}
+
+.filter-button {
+    font-size: 18px;
+    border: 1px solid #42B32F;
+    border-radius: 5px;
+    text-align: center;
+    color: #42B32F;
+    margin-bottom: 30px;
+
+}
+
+.filter-button:hover {
+    font-size: 18px;
+    border: 1px solid #42B32F;
+    border-radius: 5px;
+    text-align: center;
+    color: #ffffff;
+    background-color: #42B32F;
+
+}
+
+.btn-default:active .filter-button:active {
+    background-color: #42B32F;
+    color: white;
+}
+
+.port-image {
+    width: 100%;
+}
+
+.gallery_product {
+    margin-bottom: 30px;
+}
+
+.imgarea {
+    position: relative;
+    overflow: hidden;
+}
+
+.imgarea img {
+    width: 100%;
+    height: 100%;
+    transition: .5s;
+}
+
+.imgover {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    background: #e96868a9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all .5s ease;
+    opacity: 0;
+}
+
+.bio {
+    margin-left: 80px;
+    margin-top: 30px;
+}
+
+.bio p {
+    margin-left: -30px;
+    font-size: 14px;
+    color: #5c6873;
+}
+
+.bio h5 {
+    color: #67727c;
+}
+
+.imgover div {
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    border: 4px solid #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px -6px;
+    color: white;
+}
+
+.imgover .font {
+    border: none;
+    margin-top: 2px;
+}
+
+.col-lg-12 {
+    margin-bottom: -45px;
+    margin-top: 45px;
+}
+
+.imgarea:hover .imgover {
+    opacity: 1;
+}
